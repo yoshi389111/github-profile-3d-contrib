@@ -42,7 +42,7 @@
   "devDependencies": {
     "@types/d3": "^7.4.3",
     "@types/jest": "^29.5.14",
-    "@types/jsdom": "^21.1.7",
+    "@types/jsdom": "^30.0.0",
     "@types/node": "^22.13.9",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
@@ -62,7 +62,7 @@
   "dependencies": {
     "axios": "^1.20.0",
     "d3": "^7.9.0",
-    "jsdom": "^26.0.0"
+    "jsdom": "^31.3.0"
   },
   "pre-commit": [
     "test",
